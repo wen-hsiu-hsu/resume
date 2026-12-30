@@ -16,6 +16,9 @@ const resumeState = useState<ResumeState>("resume")
 
 const { locale, locales } = useI18n()
 
+// 輸出 <html lang>、hreflang alternate、canonical 與 og:locale
+useHead(useLocaleHead())
+
 const currentBasics = computed(
     () => (resumeState.value?.[locale.value]?.basics ?? "") as string,
 )
