@@ -1,5 +1,4 @@
-# START nuxt-robots (indexable)
- User-agent: *
+User-agent: *
+Allow: /
 
-Sitemap: https://nuxtseo.com/sitemap.xml
-# END nuxt-robots
+Sitemap: https://resume.hsiu.soy/sitemap.xml
