@@ -63,10 +63,17 @@ export default defineNuxtConfig({
     },
 
     i18n: {
+        // hreflang、<html lang>、og:locale 需要完整網址與合法語言代碼
+        baseUrl: "https://resume.hsiu.soy",
         defaultLocale: "zh_tw",
         locales: [
-            { code: "en", name: "English", file: "en.json" },
-            { code: "zh_tw", name: "中文", file: "zh_tw.json" },
+            { code: "en", language: "en", name: "English", file: "en.json" },
+            {
+                code: "zh_tw",
+                language: "zh-TW",
+                name: "中文",
+                file: "zh_tw.json",
+            },
         ],
         bundle: { optimizeTranslationDirective: false },
     },
